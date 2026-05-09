@@ -1,0 +1,74 @@
+[train] Reward function: 'stigmergic'
+[train] Available reward functions: ['adaptive_pressure', 'combat', 'denial_and_expand', 'full_spectrum', 'hybrid', 'paint_contest', 'paint_delta', 'paint_territory', 'sparse', 'stigmergic', 'survival']
+[train] Model parameters: 148,860
+[train] Run name: 'stigmergic'
+[train] Training IPPO against 'justwokeup_port'
+[train] Maps: ['DefaultSmall', 'DefaultMedium', 'FourCorners']
+[train] Games/batch: 8, Iterations: 500, Workers: 8
+[train] Checkpoints: rl/checkpoints/stigmergic
+
+[iter    1] wr=0.00  cum_wr=0.00  trans=21,631  p_loss=0.1522  v_loss=0.2213  ent=4.494  t=242.6s
+[iter   10] wr=0.00  cum_wr=0.00  trans=23,370  p_loss=0.0929  v_loss=0.0989  ent=4.014  t=93.5s
+[iter   20] wr=0.00  cum_wr=0.00  trans=25,611  p_loss=0.0467  v_loss=0.0986  ent=3.763  t=71.5s
+[iter   30] wr=0.00  cum_wr=0.00  trans=31,208  p_loss=0.1180  v_loss=0.1036  ent=3.746  t=69.4s
+[iter   40] wr=0.00  cum_wr=0.00  trans=33,346  p_loss=0.0324  v_loss=0.0715  ent=3.612  t=66.1s
+[iter   50] wr=0.00  cum_wr=0.00  trans=22,357  p_loss=0.0626  v_loss=0.1193  ent=3.579  t=80.3s
+[train] Checkpoint saved: rl/checkpoints/stigmergic/model_iter_50.pt
+[iter   60] wr=0.00  cum_wr=0.00  trans=36,702  p_loss=0.1026  v_loss=0.1128  ent=3.692  t=71.8s
+[iter   70] wr=0.00  cum_wr=0.00  trans=40,349  p_loss=0.1065  v_loss=0.1116  ent=3.557  t=84.4s
+[iter   80] wr=0.00  cum_wr=0.00  trans=28,122  p_loss=0.0562  v_loss=0.1308  ent=3.486  t=68.0s
+[iter   90] wr=0.00  cum_wr=0.00  trans=31,282  p_loss=0.0442  v_loss=0.1537  ent=3.450  t=81.3s
+[iter  100] wr=0.00  cum_wr=0.00  trans=22,385  p_loss=0.0070  v_loss=0.1723  ent=3.644  t=55.6s
+[train] Checkpoint saved: rl/checkpoints/stigmergic/model_iter_100.pt
+[iter  110] wr=0.00  cum_wr=0.00  trans=25,748  p_loss=0.1609  v_loss=0.1952  ent=3.502  t=55.0s
+[iter  120] wr=0.00  cum_wr=0.00  trans=24,569  p_loss=0.0658  v_loss=0.1910  ent=3.599  t=150.1s
+[iter  130] wr=0.00  cum_wr=0.00  trans=24,279  p_loss=0.1353  v_loss=0.0937  ent=3.829  t=44.3s
+[iter  140] wr=0.00  cum_wr=0.00  trans=45,798  p_loss=0.0486  v_loss=0.2885  ent=3.282  t=117.1s
+[iter  150] wr=0.00  cum_wr=0.00  trans=25,698  p_loss=0.0387  v_loss=0.2518  ent=3.263  t=51.8s
+[train] Checkpoint saved: rl/checkpoints/stigmergic/model_iter_150.pt
+[iter  160] wr=0.00  cum_wr=0.00  trans=35,953  p_loss=0.1800  v_loss=0.2888  ent=3.219  t=82.1s
+[iter  170] wr=0.00  cum_wr=0.00  trans=34,429  p_loss=0.1017  v_loss=0.2197  ent=3.446  t=67.4s
+[iter  180] wr=0.00  cum_wr=0.00  trans=38,002  p_loss=0.0490  v_loss=0.2328  ent=3.392  t=71.0s
+[iter  190] wr=0.00  cum_wr=0.00  trans=30,961  p_loss=0.0823  v_loss=0.1945  ent=3.541  t=126.7s
+[iter  200] wr=0.00  cum_wr=0.00  trans=27,780  p_loss=0.0526  v_loss=0.3024  ent=3.375  t=68.4s
+[train] Checkpoint saved: rl/checkpoints/stigmergic/model_iter_200.pt
+[iter  210] wr=0.00  cum_wr=0.00  trans=29,063  p_loss=0.0026  v_loss=0.1983  ent=3.542  t=69.2s
+[iter  220] wr=0.00  cum_wr=0.00  trans=28,221  p_loss=0.0370  v_loss=0.2994  ent=3.553  t=224.7s
+[iter  230] wr=0.00  cum_wr=0.00  trans=29,911  p_loss=0.0616  v_loss=0.2351  ent=3.609  t=100.9s
+[iter  240] wr=0.00  cum_wr=0.00  trans=36,193  p_loss=0.0115  v_loss=0.2965  ent=3.326  t=97.9s
+[iter  250] wr=0.00  cum_wr=0.00  trans=37,500  p_loss=0.0484  v_loss=0.2207  ent=3.666  t=88.6s
+[train] Checkpoint saved: rl/checkpoints/stigmergic/model_iter_250.pt
+[iter  260] wr=0.00  cum_wr=0.00  trans=28,126  p_loss=0.0949  v_loss=0.2272  ent=3.677  t=51.6s
+[iter  270] wr=0.00  cum_wr=0.00  trans=25,657  p_loss=0.0444  v_loss=0.1342  ent=3.721  t=101.2s
+[iter  280] wr=0.00  cum_wr=0.00  trans=24,324  p_loss=0.0637  v_loss=0.1615  ent=3.610  t=67.9s
+[iter  290] wr=0.00  cum_wr=0.00  trans=36,222  p_loss=0.1045  v_loss=0.2803  ent=3.380  t=64.0s
+[iter  300] wr=0.00  cum_wr=0.00  trans=24,475  p_loss=0.0766  v_loss=0.2268  ent=3.490  t=50.3s
+[train] Checkpoint saved: rl/checkpoints/stigmergic/model_iter_300.pt
+[iter  310] wr=0.00  cum_wr=0.00  trans=38,368  p_loss=0.0495  v_loss=0.3752  ent=3.181  t=104.7s
+[iter  320] wr=0.00  cum_wr=0.00  trans=33,489  p_loss=0.0772  v_loss=0.2189  ent=3.498  t=43.3s
+[iter  330] wr=0.00  cum_wr=0.00  trans=19,601  p_loss=0.0590  v_loss=0.2633  ent=3.577  t=136.4s
+[iter  340] wr=0.00  cum_wr=0.00  trans=32,146  p_loss=0.0522  v_loss=0.2139  ent=3.412  t=66.6s
+[iter  350] wr=0.00  cum_wr=0.00  trans=43,217  p_loss=0.0601  v_loss=0.2951  ent=3.289  t=86.7s
+[train] Checkpoint saved: rl/checkpoints/stigmergic/model_iter_350.pt
+[iter  360] wr=0.00  cum_wr=0.00  trans=35,083  p_loss=0.0467  v_loss=0.3802  ent=3.140  t=69.3s
+[iter  370] wr=0.00  cum_wr=0.00  trans=20,678  p_loss=0.0430  v_loss=0.1810  ent=3.518  t=101.2s
+[iter  380] wr=0.00  cum_wr=0.00  trans=28,527  p_loss=0.0470  v_loss=0.2193  ent=3.254  t=65.6s
+[iter  390] wr=0.00  cum_wr=0.00  trans=25,320  p_loss=0.0271  v_loss=0.2041  ent=3.495  t=68.3s
+[iter  400] wr=0.00  cum_wr=0.00  trans=25,758  p_loss=0.0959  v_loss=0.1904  ent=3.436  t=65.4s
+[train] Checkpoint saved: rl/checkpoints/stigmergic/model_iter_400.pt
+[iter  410] wr=0.00  cum_wr=0.00  trans=28,703  p_loss=0.0891  v_loss=0.2390  ent=3.332  t=62.8s
+[iter  420] wr=0.00  cum_wr=0.00  trans=30,874  p_loss=-0.0048  v_loss=0.2401  ent=3.251  t=95.4s
+[iter  430] wr=0.00  cum_wr=0.00  trans=37,846  p_loss=0.0502  v_loss=0.2873  ent=3.157  t=66.0s
+[iter  440] wr=0.00  cum_wr=0.00  trans=30,897  p_loss=0.1496  v_loss=0.2474  ent=3.287  t=87.1s
+[iter  450] wr=0.00  cum_wr=0.00  trans=29,401  p_loss=0.0790  v_loss=0.3132  ent=3.279  t=54.3s
+[train] Checkpoint saved: rl/checkpoints/stigmergic/model_iter_450.pt
+[iter  460] wr=0.00  cum_wr=0.00  trans=28,731  p_loss=0.0681  v_loss=0.2193  ent=3.396  t=57.5s
+[iter  470] wr=0.00  cum_wr=0.00  trans=33,561  p_loss=0.0732  v_loss=0.2239  ent=3.172  t=153.9s
+[iter  480] wr=0.00  cum_wr=0.00  trans=16,659  p_loss=0.0567  v_loss=0.2148  ent=3.267  t=42.0s
+[iter  490] wr=0.00  cum_wr=0.00  trans=20,132  p_loss=0.0863  v_loss=0.1247  ent=3.480  t=39.5s
+[iter  500] wr=0.00  cum_wr=0.00  trans=24,064  p_loss=0.0664  v_loss=0.2336  ent=3.396  t=51.4s
+[train] Checkpoint saved: rl/checkpoints/stigmergic/model_iter_500.pt
+[train] Checkpoint saved: rl/checkpoints/stigmergic/model_final.pt
+
+[train] Training complete.
+[train] Final cumulative win rate: 0/4000 = 0.000

@@ -1,0 +1,1 @@
+{"iteration": 1, "win_rate": 0.0, "cumulative_win_rate": 0.0, "total_games": 2, "transitions": 6406, "reward_fn": "paint_territory", "policy_loss": 0.0917204950004816, "value_loss": 0.10762523720040917, "entropy": 4.492711424827576, "time": 26.294155597686768}

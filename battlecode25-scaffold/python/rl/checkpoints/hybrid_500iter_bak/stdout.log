@@ -1,0 +1,74 @@
+[train] Reward function: 'hybrid'
+[train] Available reward functions: ['adaptive_pressure', 'combat', 'denial_and_expand', 'full_spectrum', 'hybrid', 'paint_contest', 'paint_delta', 'paint_territory', 'sparse', 'stigmergic', 'survival']
+[train] Model parameters: 148,860
+[train] Run name: 'hybrid'
+[train] Training IPPO against 'justwokeup_port'
+[train] Maps: ['DefaultSmall', 'DefaultMedium', 'FourCorners']
+[train] Games/batch: 8, Iterations: 500, Workers: 8
+[train] Checkpoints: rl/checkpoints/hybrid
+
+[iter    1] wr=0.00  cum_wr=0.00  trans=24,363  p_loss=0.2237  v_loss=0.2416  ent=4.494  t=242.2s
+[iter   10] wr=0.00  cum_wr=0.00  trans=23,644  p_loss=0.1440  v_loss=0.1203  ent=3.835  t=89.7s
+[iter   20] wr=0.00  cum_wr=0.00  trans=33,108  p_loss=0.0293  v_loss=0.1520  ent=3.418  t=66.2s
+[iter   30] wr=0.00  cum_wr=0.00  trans=35,261  p_loss=0.0561  v_loss=0.1225  ent=3.238  t=84.8s
+[iter   40] wr=0.00  cum_wr=0.00  trans=36,968  p_loss=0.0493  v_loss=0.0905  ent=3.175  t=94.8s
+[iter   50] wr=0.00  cum_wr=0.00  trans=26,345  p_loss=0.0063  v_loss=0.1065  ent=3.115  t=56.8s
+[train] Checkpoint saved: rl/checkpoints/hybrid/model_iter_50.pt
+[iter   60] wr=0.00  cum_wr=0.00  trans=19,603  p_loss=0.0315  v_loss=0.1064  ent=3.146  t=39.4s
+[iter   70] wr=0.00  cum_wr=0.00  trans=29,014  p_loss=0.0435  v_loss=0.1242  ent=3.040  t=111.9s
+[iter   80] wr=0.00  cum_wr=0.00  trans=31,482  p_loss=0.1287  v_loss=0.1150  ent=3.255  t=85.0s
+[iter   90] wr=0.00  cum_wr=0.00  trans=28,643  p_loss=0.0468  v_loss=0.0770  ent=3.390  t=151.1s
+[iter  100] wr=0.00  cum_wr=0.00  trans=40,338  p_loss=0.0635  v_loss=0.0768  ent=3.445  t=102.4s
+[train] Checkpoint saved: rl/checkpoints/hybrid/model_iter_100.pt
+[iter  110] wr=0.00  cum_wr=0.00  trans=21,609  p_loss=-0.0421  v_loss=0.1010  ent=3.100  t=59.1s
+[iter  120] wr=0.00  cum_wr=0.00  trans=37,327  p_loss=-0.0008  v_loss=0.0812  ent=3.092  t=108.5s
+[iter  130] wr=0.00  cum_wr=0.00  trans=27,544  p_loss=0.1337  v_loss=0.1146  ent=3.000  t=51.7s
+[iter  140] wr=0.00  cum_wr=0.00  trans=34,697  p_loss=0.0467  v_loss=0.0818  ent=3.141  t=120.5s
+[iter  150] wr=0.00  cum_wr=0.00  trans=18,515  p_loss=0.0601  v_loss=0.0895  ent=3.228  t=42.6s
+[train] Checkpoint saved: rl/checkpoints/hybrid/model_iter_150.pt
+[iter  160] wr=0.00  cum_wr=0.00  trans=26,700  p_loss=0.0404  v_loss=0.1124  ent=2.910  t=104.9s
+[iter  170] wr=0.00  cum_wr=0.00  trans=39,795  p_loss=0.0336  v_loss=0.0928  ent=3.006  t=74.8s
+[iter  180] wr=0.00  cum_wr=0.00  trans=44,551  p_loss=-0.0220  v_loss=0.0865  ent=3.094  t=127.8s
+[iter  190] wr=0.00  cum_wr=0.00  trans=23,730  p_loss=0.0768  v_loss=0.0821  ent=3.194  t=41.1s
+[iter  200] wr=0.00  cum_wr=0.00  trans=30,207  p_loss=0.0381  v_loss=0.0821  ent=3.301  t=67.0s
+[train] Checkpoint saved: rl/checkpoints/hybrid/model_iter_200.pt
+[iter  210] wr=0.00  cum_wr=0.00  trans=28,347  p_loss=0.0977  v_loss=0.0878  ent=3.055  t=57.7s
+[iter  220] wr=0.00  cum_wr=0.00  trans=39,545  p_loss=0.1145  v_loss=0.0971  ent=2.870  t=65.3s
+[iter  230] wr=0.00  cum_wr=0.00  trans=32,437  p_loss=0.1006  v_loss=0.0735  ent=2.940  t=56.9s
+[iter  240] wr=0.00  cum_wr=0.00  trans=30,096  p_loss=0.1114  v_loss=0.1114  ent=3.067  t=63.8s
+[iter  250] wr=0.00  cum_wr=0.00  trans=36,543  p_loss=0.0235  v_loss=0.0730  ent=3.057  t=66.5s
+[train] Checkpoint saved: rl/checkpoints/hybrid/model_iter_250.pt
+[iter  260] wr=0.00  cum_wr=0.00  trans=25,035  p_loss=0.0510  v_loss=0.0730  ent=3.129  t=53.1s
+[iter  270] wr=0.00  cum_wr=0.00  trans=25,630  p_loss=0.0360  v_loss=0.1249  ent=2.803  t=56.4s
+[iter  280] wr=0.00  cum_wr=0.00  trans=22,096  p_loss=0.0527  v_loss=0.0943  ent=2.651  t=38.7s
+[iter  290] wr=0.00  cum_wr=0.00  trans=32,013  p_loss=0.0551  v_loss=0.1056  ent=3.153  t=69.9s
+[iter  300] wr=0.00  cum_wr=0.00  trans=36,967  p_loss=0.0323  v_loss=0.0696  ent=3.073  t=98.7s
+[train] Checkpoint saved: rl/checkpoints/hybrid/model_iter_300.pt
+[iter  310] wr=0.00  cum_wr=0.00  trans=41,519  p_loss=0.1219  v_loss=0.0916  ent=2.995  t=187.8s
+[iter  320] wr=0.00  cum_wr=0.00  trans=34,051  p_loss=-0.0360  v_loss=0.0798  ent=3.095  t=70.8s
+[iter  330] wr=0.00  cum_wr=0.00  trans=25,318  p_loss=0.1200  v_loss=0.0816  ent=3.203  t=54.8s
+[iter  340] wr=0.00  cum_wr=0.00  trans=31,030  p_loss=0.0746  v_loss=0.0756  ent=3.384  t=71.0s
+[iter  350] wr=0.00  cum_wr=0.00  trans=37,859  p_loss=0.1334  v_loss=0.0789  ent=3.199  t=108.1s
+[train] Checkpoint saved: rl/checkpoints/hybrid/model_iter_350.pt
+[iter  360] wr=0.00  cum_wr=0.00  trans=22,500  p_loss=0.0118  v_loss=0.0887  ent=2.877  t=54.7s
+[iter  370] wr=0.00  cum_wr=0.00  trans=25,344  p_loss=-0.0476  v_loss=0.0862  ent=3.017  t=63.3s
+[iter  380] wr=0.00  cum_wr=0.00  trans=35,592  p_loss=-0.0200  v_loss=0.0633  ent=2.902  t=79.0s
+[iter  390] wr=0.00  cum_wr=0.00  trans=22,095  p_loss=-0.0005  v_loss=0.0697  ent=3.313  t=51.1s
+[iter  400] wr=0.00  cum_wr=0.00  trans=25,196  p_loss=0.0700  v_loss=0.0730  ent=2.998  t=63.8s
+[train] Checkpoint saved: rl/checkpoints/hybrid/model_iter_400.pt
+[iter  410] wr=0.00  cum_wr=0.00  trans=23,477  p_loss=0.0360  v_loss=0.0915  ent=2.901  t=52.3s
+[iter  420] wr=0.00  cum_wr=0.00  trans=32,320  p_loss=-0.0100  v_loss=0.0748  ent=3.146  t=55.2s
+[iter  430] wr=0.00  cum_wr=0.00  trans=21,207  p_loss=0.0304  v_loss=0.1160  ent=3.006  t=38.0s
+[iter  440] wr=0.00  cum_wr=0.00  trans=26,392  p_loss=0.0443  v_loss=0.1023  ent=3.018  t=46.4s
+[iter  450] wr=0.00  cum_wr=0.00  trans=22,594  p_loss=0.0564  v_loss=0.0635  ent=3.071  t=53.0s
+[train] Checkpoint saved: rl/checkpoints/hybrid/model_iter_450.pt
+[iter  460] wr=0.00  cum_wr=0.00  trans=26,036  p_loss=-0.0179  v_loss=0.0897  ent=3.150  t=76.2s
+[iter  470] wr=0.00  cum_wr=0.00  trans=26,806  p_loss=0.0446  v_loss=0.0823  ent=2.894  t=54.1s
+[iter  480] wr=0.00  cum_wr=0.00  trans=41,701  p_loss=-0.0085  v_loss=0.0755  ent=2.926  t=61.8s
+[iter  490] wr=0.00  cum_wr=0.00  trans=33,954  p_loss=-0.0015  v_loss=0.0939  ent=2.942  t=62.6s
+[iter  500] wr=0.00  cum_wr=0.00  trans=23,348  p_loss=0.0392  v_loss=0.0717  ent=3.129  t=43.2s
+[train] Checkpoint saved: rl/checkpoints/hybrid/model_iter_500.pt
+[train] Checkpoint saved: rl/checkpoints/hybrid/model_final.pt
+
+[train] Training complete.
+[train] Final cumulative win rate: 0/4000 = 0.000

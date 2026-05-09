@@ -1,0 +1,6 @@
+# Force shell scripts to LF in the repo so they work inside Linux containers
+# regardless of which OS committed them.
+*.sh text eol=lf
+
+# Everything else: auto-detect (default Git behavior)
+* text=auto

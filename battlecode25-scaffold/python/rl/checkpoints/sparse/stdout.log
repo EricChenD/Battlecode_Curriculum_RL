@@ -1,0 +1,45 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/repo/rl/train.py", line 375, in <module>
+    main()
+  File "/repo/rl/train.py", line 203, in main
+    result = env.run_episode()
+             ^^^^^^^^^^^^^^^^^
+  File "/repo/rl/env.py", line 97, in run_episode
+    run_game(game_args)
+  File "/usr/local/lib/python3.12/site-packages/battlecode25/engine/game/play.py", line 88, in run_game
+    game.run_round()
+  File "/usr/local/lib/python3.12/site-packages/battlecode25/engine/game/game.py", line 84, in run_round
+    self.each_robot_update(run_turn)
+  File "/usr/local/lib/python3.12/site-packages/battlecode25/engine/game/game.py", line 524, in each_robot_update
+    func(self.id_to_robot[id])
+  File "/usr/local/lib/python3.12/site-packages/battlecode25/engine/game/game.py", line 71, in run_turn
+    robot.turn()
+  File "/usr/local/lib/python3.12/site-packages/battlecode25/engine/game/robot.py", line 95, in turn
+    self.runner.run()
+  File "/usr/local/lib/python3.12/site-packages/battlecode25/engine/container/runner.py", line 259, in run
+    self.thread.finished_event.wait()
+  File "/usr/local/lib/python3.12/threading.py", line 655, in wait
+    signaled = self._cond.wait(timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/threading.py", line 355, in wait
+    waiter.acquire()
+KeyboardInterrupt
+Exception ignored in: <module 'threading' from '/usr/local/lib/python3.12/threading.py'>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/threading.py", line 1624, in _shutdown
+    lock.acquire()
+KeyboardInterrupt: 
+[train] Reward function: 'sparse'
+[train] Available reward functions: ['adaptive_pressure', 'combat', 'denial_and_expand', 'full_spectrum', 'hybrid', 'paint_contest', 'paint_delta', 'paint_territory', 'sparse', 'survival']
+[train] Model parameters: 148,860
+[train] Run name: 'sparse'
+[train] Training IPPO against 'justwokeup_full'
+[train] Maps: ['DefaultSmall']
+[train] Games/batch: 4, Iterations: 500, Workers: 1
+[train] Checkpoints: rl/checkpoints/sparse
+
+[iter    1] wr=0.00  cum_wr=0.00  trans=15,277  p_loss=0.2359  v_loss=0.1259  ent=4.493  t=687.4s
+[iter   10] wr=0.00  cum_wr=0.00  trans=27,820  p_loss=-0.0110  v_loss=0.0088  ent=2.698  t=269.5s
+[iter   20] wr=0.00  cum_wr=0.00  trans=55,580  p_loss=0.0397  v_loss=0.0035  ent=1.495  t=491.6s

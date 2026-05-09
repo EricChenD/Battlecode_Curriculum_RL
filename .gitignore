@@ -1,0 +1,18 @@
+# Battlecode generated artifacts (regeneratable, per-user)
+**/matches/*.bc25
+**/.temp/
+**/client/
+
+# Python
+**/__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+rl/checkpoints/
+rl/figures/
+rl/exports/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

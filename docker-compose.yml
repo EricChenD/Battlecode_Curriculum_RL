@@ -1,0 +1,58 @@
+# Runs Battlecode 2025 Python-bot games in a reproducible container.
+#
+# Build context is the parent directory (Swarm/) so the Dockerfile can COPY
+# files from the sibling battlecode25-scaffold/ repo.
+#
+# Usage:
+#   docker compose build              # one-time; rebuild after engine bumps
+#   docker compose run --rm game      # drops into bash inside /scaffold
+#
+# Inside the shell:
+#   python run.py update              # first time only: syncs engine_version.txt
+#   python run.py run                 # plays examplefuncsplayer vs itself
+#
+# Replays land in ../battlecode25-scaffold/python/matches/ on the host,
+# playable with the Battlecode desktop client on your native OS.
+
+services:
+  game:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - ./battlecode25-scaffold/python:/scaffold
+    working_dir: /scaffold
+    tty: true
+    stdin_open: true
+
+  # RL training: mounts the full repo so `rl/` is accessible alongside the
+  # scaffold.  Working dir is the repo root.
+  #   docker compose run --rm train bash
+  #   pip install torch --index-url https://download.pytorch.org/whl/cpu
+  #   python -m rl.train
+  train:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - .:/repo
+    working_dir: /repo/battlecode25-scaffold/python
+    environment:
+      - PYTHONPATH=/repo:/repo/battlecode25-scaffold/python
+    tty: true
+    stdin_open: true
+
+  # Pulls the Battlecode desktop replay client for a specific host OS into
+  # ./battlecode25-scaffold/python/client/. Pass the target platform as the
+  # command argument — linux / win / mac — NOT the container's OS.
+  #   docker compose run --rm client-download linux   (Linux host)
+  #   docker compose run --rm client-download win     (Windows host)
+  #   docker compose run --rm client-download mac     (macOS host)
+  client-download:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - ./battlecode25-scaffold/python:/scaffold
+    entrypoint: ["python", "/opt/scripts/download_client.py"]
+    command: ["linux"]

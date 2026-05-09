@@ -1,0 +1,45 @@
+[train] Reward function: 'paint_territory'
+[train] Available reward functions: ['combat', 'hybrid', 'paint_delta', 'paint_territory', 'sparse', 'survival']
+[train] Model parameters: 148,860
+[train] Run name: 'paint_territory'
+[train] Training IPPO against 'justwokeup_full'
+[train] Maps: ['DefaultSmall']
+[train] Games/batch: 2, Iterations: 48, Workers: 2
+[train] Checkpoints: rl/checkpoints/paint_territory
+
+[iter    1] wr=0.00  cum_wr=0.00  trans=6,406  p_loss=0.0917  v_loss=0.1076  ent=4.493  t=26.3s
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/repo/rl/train.py", line 371, in <module>
+    return cfg
+    ^^^^^^
+  File "/repo/rl/train.py", line 193, in main
+    batch_wins = 0
+                  
+  File "/repo/rl/train.py", line 287, in _collect_parallel
+    seed = cfg.seed + iteration * 1000 + g
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/multiprocessing/pool.py", line 367, in map
+    return self._map_async(func, iterable, mapstar, chunksize).get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/multiprocessing/pool.py", line 768, in get
+    self.wait(timeout)
+  File "/usr/local/lib/python3.12/multiprocessing/pool.py", line 765, in wait
+    self._event.wait(timeout)
+  File "/usr/local/lib/python3.12/threading.py", line 655, in wait
+    signaled = self._cond.wait(timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/threading.py", line 355, in wait
+    waiter.acquire()
+KeyboardInterrupt
+Exception ignored in atexit callback: <bound method finalize._exitfunc of <class 'weakref.finalize'>>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/weakref.py", line 666, in _exitfunc
+    f()
+  File "/usr/local/lib/python3.12/weakref.py", line 590, in __call__
+    return info.func(*info.args, **(info.kwargs or {}))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/library.py", line 479, in _del_library
+    m.reset()
+KeyboardInterrupt: 
